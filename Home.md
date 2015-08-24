@@ -7,3 +7,8 @@ Welcome to the ModernUIAnimation documentation!
 ModernUIAnimation is the attempt of bringing moving and fading animations like the ones used in Moder UI apps to WPF and operating systems prior to Windows 8.
 
 The effects are intended to be used via xaml markup and are entirely compatible with the MVVM pattern for WPF.
+
+##Quick start
+
+* Take a look at a code example
+* Take a look at the Behavior itself
