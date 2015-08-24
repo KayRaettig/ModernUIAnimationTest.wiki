@@ -8,5 +8,6 @@ The effects are intended to be used via xaml markup and are entirely compatible 
 
 ##Quick start
 
-* Take a look at a [[code example|https://github.com/KayRaettig/ModernUIAnimation/wiki/Code-Example]].
-* Take a look at the [[Behavior|https://github.com/KayRaettig/ModernUIAnimation/wiki/AnimationBehavior]] itself
+* Take a look at the [[code example|https://github.com/KayRaettig/ModernUIAnimation/wiki/Code-Example]].
+* Check out the [[Behavior|https://github.com/KayRaettig/ModernUIAnimation/wiki/AnimationBehavior]] itself.
+* Take note of an [[interface|https://github.com/KayRaettig/ModernUIAnimation/wiki/IRemoveChild]] you should know about.
