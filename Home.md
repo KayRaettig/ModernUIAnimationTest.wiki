@@ -1,5 +1,3 @@
-Welcome to the ModernUIAnimation documentation!
-
 #Introduction
 
 ##What is ModernUIAnimation
