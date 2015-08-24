@@ -3,7 +3,8 @@
 
 1. Add a namespace reference to your xaml file  
 ```xaml
-xmlns:at="clr-namespace:ModernAnimationTest"```
+xmlns:at="clr-namespace:ModernAnimationTest"
+```
 
 2. Add a reference to the interactivity namespace to your xaml  
 `xmlns:l="http://schemas.microsoft.com/expression/2010/interactivity"`
