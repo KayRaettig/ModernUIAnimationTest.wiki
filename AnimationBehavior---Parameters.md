@@ -16,4 +16,4 @@ Default value is 500 (half a second).
 
 * EasingFunction
 The function used to speed up the animation based on mathematical algorithms.
-See [[this page|https://msdn.microsoft.com/en-us/library/vstudio/ee308751%28v=vs.100%29.aspx]] for further information.
+See [[the MSDN page on easing functions|https://msdn.microsoft.com/en-us/library/vstudio/ee308751%28v=vs.100%29.aspx]] for further information.
