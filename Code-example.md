@@ -8,8 +8,7 @@
 `xmlns:l="http://schemas.microsoft.com/expression/2010/interactivity"`
 
 3. Select your control and create an instance of the behavior  
-```
-    <Grid>
+```xaml
         <StackPanel>
             <l:Interaction.Behaviors>
                 <at:AnimationBehavior InAnimation="Left"/>
