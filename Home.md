@@ -11,4 +11,4 @@ The effects are intended to be used via xaml markup and are entirely compatible 
 ##Quick start
 
 * Take a look at a code example
-* Take a look at the Behavior itself
+* Take a look at the [[Behavior|https://github.com/KayRaettig/ModernUIAnimation/wiki/AnimationBehavior]] itself
