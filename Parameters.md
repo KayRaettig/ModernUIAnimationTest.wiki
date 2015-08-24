@@ -3,11 +3,11 @@
 The following parameters are available to customize the animation experience:
 
 * **InAnimation**  
-If defined, states that an in-animation is performed. The enum contains four values that allow ypu to specify the direction in which the control should be moved when animated.
+If defined, states that an in-animation is performed. The enum contains four values that allow ypu to specify the direction in which the control should be moved when animated.  
 If omitted, no moving is performed.
 
 * **OutAnimation**  
-If defined, states that an out-animation is performed. The enum contains four values that allow ypu to specify the direction in which the control should be moved when animated.
+If defined, states that an out-animation is performed. The enum contains four values that allow ypu to specify the direction in which the control should be moved when animated.  
 If omitted, no moving is performed.
 
 * **AnimationTimeMS**  
