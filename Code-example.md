@@ -2,12 +2,12 @@
 ###How to use ModernUIAnimation
 
 1. Add a namespace reference to your xaml file  
-```xml
+```
 xmlns:at="clr-namespace:ModernAnimationTest"
 ```
 
 2. Add a reference to the interactivity namespace to your xaml  
-```xml
+```
 xmlns:l="http://schemas.microsoft.com/expression/2010/interactivity"
 ```
 
